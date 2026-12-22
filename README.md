@@ -9,6 +9,7 @@ Le dataset provient de Kaggle : [Electronic components and devices](https://www.
 ```
 nn-lab/
 ├── README.md
+├── Pipfile / Pipfile.lock              # Dependances pipenv
 ├── notebooks/
 │   └── composants_electroniques.ipynb   # Notebook principal
 ├── data/                                # Dataset (non versionne)
@@ -17,23 +18,26 @@ nn-lab/
 
 ## Prérequis
 
-- Python 3.10+
-- PyTorch et torchvision
+- Python (version declaree dans le `Pipfile`)
+- pipenv (gestion des dependances)
 - Kaggle API (token `kaggle.json` place dans `~/.kaggle/` ou variable `KAGGLE_USERNAME` / `KAGGLE_KEY`)
 
 Installation des dépendances :
 
 ```bash
-pip install torch torchvision kaggle matplotlib scikit-learn
+pipenv install
 ```
+
+Les dependances sont verrouillees dans le `Pipfile.lock`.
 
 ## Utilisation
 
 1. Récupérer le token Kaggle API depuis votre compte Kaggle.
-2. Ouvrir le notebook :
+2. Installer les dependances puis ouvrir le notebook :
 
 ```bash
-jupyter notebook notebooks/composants_electroniques.ipynb
+pipenv install
+pipenv run jupyter notebook notebooks/composants_electroniques.ipynb
 ```
 
 3. Exécuter les cellules de préparation des données, puis les différentes approches de modèles.
