@@ -9,7 +9,7 @@ Le dataset provient de Kaggle : [Electronic components and devices](https://www.
 ```
 nn-lab/
 ├── README.md
-├── Pipfile / Pipfile.lock              # Dependances pipenv
+├── Pipfile.lock                             # Dependances pipenv (verrouillees)
 ├── notebooks/
 │   └── composants_electroniques.ipynb   # Notebook principal
 ├── data/                                # Dataset (non versionne)
@@ -18,7 +18,7 @@ nn-lab/
 
 ## Prérequis
 
-- Python (version declaree dans le `Pipfile`)
+- Python (version declaree dans le `Pipfile.lock`)
 - pipenv (gestion des dependances)
 - Kaggle API (token `kaggle.json` place dans `~/.kaggle/` ou variable `KAGGLE_USERNAME` / `KAGGLE_KEY`)
 
